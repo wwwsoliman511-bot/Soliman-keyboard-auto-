@@ -30,4 +30,5 @@ jobs:
       with:
         name: AutoTypeKeyboard-APK
         path: app/build/outputs/apk/debug/app-debug.apk
+
         
